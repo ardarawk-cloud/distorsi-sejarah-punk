@@ -9,6 +9,6 @@ Social content → Website archive → eBook → physical book.
 Static HTML/CSS, Cloudflare-ready.
 
 ## Current editorial state
-Season 1. Episodes 01–14 completed in the active registry. Episode 15: Punk & Zine.
+Season 1. Episodes 01–16 in the repository archive. Latest: Episode 16 — Anarcho Punk. Public deployment must be verified separately.
 
 Produced by [NADMO STUDIO](https://nadmo.id/).
